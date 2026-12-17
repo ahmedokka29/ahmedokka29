@@ -14,7 +14,7 @@
 - 🔐 Currently exploring **AI Red Teaming** and **AI Security** research
 - 🔨 Currently working on **[mini-RAG](https://github.com/ahmedokka29/mini-rag)** — a production-grade RAG system
 - 📫 Reach me at **ahmedgamal.dev@hotmail.com**
-- 📄 [Resume](https://drive.google.com/file/d/1lJBB7v960VY8vG1K5SXYghAk2bh68h9d/view?usp=sharing)
+- 📄 [Resume](https://drive.google.com/file/d/1fDUWc5YyTKbATYG99kRA2NInxGU7j_eq/view?usp=sharing)
 
 ---
 
